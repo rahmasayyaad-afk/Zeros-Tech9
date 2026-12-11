@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeros Tech — Build • Protect • Innovate | End-to-End Digital Solutions</title>
+  <meta name="description" content="Zeros Tech is an Egyptian technology company transforming real-world ideas and business challenges into intelligent, secure, and scalable digital solutions across web, mobile, AI, cybersecurity, networking, robotics, and digital transformation.">
+  <meta name="keywords" content="Zeros Tech, Egyptian technology company, software development, artificial intelligence, cybersecurity, networking solutions, robotics, Arduino, digital transformation, web development, mobile applications">
+  <meta name="author" content="Zeros Tech">
+  <meta name="theme-color" content="#07111F">
+
+  <!-- Open Graph / SEO Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zeros Tech — Build • Protect • Innovate">
+  <meta property="og:description" content="One client — multiple solutions — an integrated ecosystem. End-to-end technology partner for startups, entrepreneurs, and enterprises.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_EG">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307111F'/%3E%3Cg transform='translate(32,32) scale(0.5)'%3E%3Ccircle cx='0' cy='0' r='7' fill='%23F4F8FF'/%3E%3Cg transform='rotate(-12)'%3E%3Cpath d='M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5' fill='none' stroke='%2371DCFF' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='0' cy='-40' r='5.2' fill='none' stroke='%23F4F8FF' stroke-width='4.5'/%3E%3C/g%3E%3Cg transform='rotate(-128)'%3E%3Cpath d='M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5' fill='none' stroke='%231677FF' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='0' cy='-40' r='5.2' fill='none' stroke='%23F4F8FF' stroke-width='4.5'/%3E%3C/g%3E%3Cg transform='rotate(118)'%3E%3Cpath d='M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5' fill='none' stroke='%2371DCFF' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='0' cy='-40' r='5.2' fill='none' stroke='%23F4F8FF' stroke-width='4.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Inter (English), Cairo (Arabic), Playfair Display (Brand Wordmark) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <!-- Skip Navigation for Accessibility -->
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Site Header & Primary Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" dir="ltr" aria-label="Zeros Tech Home">
+        <span class="brand-logo__main">
+          <svg class="brand-logo__mark" width="40" height="40" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="ztOrbitHeader" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" style="stop-color: var(--text-primary)"/>
+                <stop offset="42%" style="stop-color: var(--accent-cyan)"/>
+                <stop offset="100%" style="stop-color: var(--accent-blue)"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(50,50)">
+              <circle cx="0" cy="0" r="6.5" fill="currentColor"/>
+              <g transform="rotate(-12)">
+                <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitHeader)" stroke-width="4.2" stroke-linecap="round"/>
+                <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+              </g>
+              <g transform="rotate(-128)">
+                <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitHeader)" stroke-width="4.2" stroke-linecap="round"/>
+                <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+              </g>
+              <g transform="rotate(118)">
+                <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitHeader)" stroke-width="4.2" stroke-linecap="round"/>
+                <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+              </g>
+            </g>
+          </svg>
+          <span class="brand-logo__divider" aria-hidden="true"></span>
+          <span class="brand-logo__wordstack">
+            <span class="brand-logo__wordmark">ZER<span class="brand-logo__o">O</span>S</span>
+            <span class="brand-logo__subrow">
+              <span class="brand-logo__subline" aria-hidden="true"></span>
+              <span class="brand-logo__tech">TECH</span>
+            </span>
+          </span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">Services</a></li>
+          <li><a href="#ecosystem" class="nav-link" data-i18n="nav_ecosystem">Ecosystem</a></li>
+          <li><a href="#transformation" class="nav-link" data-i18n="nav_transformation">Transformation</a></li>
+          <li><a href="#process" class="nav-link" data-i18n="nav_process">Process</a></li>
+          <li><a href="#why-us" class="nav-link" data-i18n="nav_why">Why Us</a></li>
+          <li><a href="#vision" class="nav-link" data-i18n="nav_vision">Vision</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta" data-i18n="nav_contact">Start a Project</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="control-btn lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Arabic"
+          title="Switch Language (EN / AR)"
+        >
+          <span class="lang-toggle__label" id="lang-toggle-label">AR</span>
+        </button>
+
+        <button
+          type="button"
+          class="control-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          aria-pressed="false"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="control-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-i18n="nav_services">Services</a></li>
+          <li><a href="#ecosystem" class="mobile-nav-link" data-i18n="nav_ecosystem">Ecosystem</a></li>
+          <li><a href="#transformation" class="mobile-nav-link" data-i18n="nav_transformation">Transformation</a></li>
+          <li><a href="#process" class="mobile-nav-link" data-i18n="nav_process">Process</a></li>
+          <li><a href="#why-us" class="mobile-nav-link" data-i18n="nav_why">Why Us</a></li>
+          <li><a href="#vision" class="mobile-nav-link" data-i18n="nav_vision">Vision</a></li>
+          <li><a href="#contact" class="mobile-nav-link mobile-nav-link--cta" data-i18n="nav_contact">Start a Project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         1. HERO SECTION
+    ========================================================== -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__grid-pattern"></div>
+        <div class="hero__glow hero__glow--primary"></div>
+        <div class="hero__glow hero__glow--secondary"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content reveal">
+          <div class="hero__identity-bar">
+            <span class="eyebrow-badge">
+              <span class="eyebrow-badge__dot" aria-hidden="true"></span>
+              <span>Zeros Tech</span>
+            </span>
+            <span class="hero__slogan-pill">
+              <span data-i18n="brand_slogan">Build • Protect • Innovate</span>
+              <span class="hero__slogan-sep" aria-hidden="true">|</span>
+              <span lang="ar" dir="rtl" class="arabic-inline">بناء • حماية • تطوير</span>
+            </span>
+          </div>
+
+          <h1 id="hero-title" class="hero__title" data-i18n="hero_title">
+            Building the Future Through Technology.
+          </h1>
+
+          <p class="hero__alt-headline" lang="ar" dir="rtl" id="hero-arabic-sub">
+            نبني المستقبل من خلال التكنولوجيا.
+          </p>
+
+          <p class="hero__subtitle" data-i18n="hero_subtitle">
+            We transform ideas and real business challenges into intelligent, secure, and scalable digital solutions.
+          </p>
+
+          <p class="hero__ecosystem-line" data-i18n="core_message">
+            One client — multiple solutions — an integrated ecosystem.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#services" class="btn btn--primary" data-i18n="hero_cta_primary">
+              Explore Our Solutions
+            </a>
+            <a href="#contact" class="btn btn--secondary" data-i18n="hero_cta_secondary">
+              Start Your Project
+            </a>
+          </div>
+        </div>
+
+        <!-- Abstract Interconnected Technology Ecosystem Visual -->
+        <div class="hero__visual reveal reveal--delay-1" aria-label="Abstract interconnected technology ecosystem illustration">
+          <div class="orbit-scene">
+            <svg class="orbit-scene__lines" viewBox="0 0 480 480" fill="none" aria-hidden="true">
+              <circle cx="240" cy="240" r="185" stroke="url(#ringGrad1)" stroke-width="1" stroke-dasharray="6 6"/>
+              <circle cx="240" cy="240" r="125" stroke="url(#ringGrad2)" stroke-width="1"/>
+              <line x1="240" y1="240" x2="240" y2="55" stroke="url(#linkGrad)" stroke-width="1.2"/>
+              <line x1="240" y1="240" x2="400" y2="148" stroke="url(#linkGrad)" stroke-width="1.2"/>
+              <line x1="240" y1="240" x2="400" y2="332" stroke="url(#linkGrad)" stroke-width="1.2"/>
+              <line x1="240" y1="240" x2="240" y2="425" stroke="url(#linkGrad)" stroke-width="1.2"/>
+              <line x1="240" y1="240" x2="80" y2="332" stroke="url(#linkGrad)" stroke-width="1.2"/>
+              <line x1="240" y1="240" x2="80" y2="148" stroke="url(#linkGrad)" stroke-width="1.2"/>
+              <defs>
+                <linearGradient id="ringGrad1" x1="55" y1="55" x2="425" y2="425" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#71DCFF" stop-opacity="0.45"/>
+                  <stop offset="0.5" stop-color="#1677FF" stop-opacity="0.25"/>
+                  <stop offset="1" stop-color="#45E49B" stop-opacity="0.45"/>
+                </linearGradient>
+                <linearGradient id="ringGrad2" x1="115" y1="115" x2="365" y2="365" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#1677FF" stop-opacity="0.35"/>
+                  <stop offset="1" stop-color="#71DCFF" stop-opacity="0.2"/>
+                </linearGradient>
+                <linearGradient id="linkGrad" x1="240" y1="240" x2="400" y2="148" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#71DCFF" stop-opacity="0.6"/>
+                  <stop offset="1" stop-color="#1677FF" stop-opacity="0.2"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <div class="orbit-core">
+              <svg class="orbit-core__logo" width="44" height="44" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="ztOrbitHero" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" style="stop-color: var(--text-primary)"/>
+                    <stop offset="42%" style="stop-color: var(--accent-cyan)"/>
+                    <stop offset="100%" style="stop-color: var(--accent-blue)"/>
+                  </linearGradient>
+                </defs>
+                <g transform="translate(50,50)">
+                  <circle cx="0" cy="0" r="6.5" fill="currentColor"/>
+                  <g transform="rotate(-12)">
+                    <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitHero)" stroke-width="4.2" stroke-linecap="round"/>
+                    <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+                  </g>
+                  <g transform="rotate(-128)">
+                    <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitHero)" stroke-width="4.2" stroke-linecap="round"/>
+                    <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+                  </g>
+                  <g transform="rotate(118)">
+                    <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitHero)" stroke-width="4.2" stroke-linecap="round"/>
+                    <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+                  </g>
+                </g>
+              </svg>
+              <span class="orbit-core__label">ZER<span class="brand-logo__o">O</span>S</span>
+              <span class="orbit-core__sub" data-i18n="hero_core_sub">Ecosystem</span>
+            </div>
+
+            <div class="orbit-node orbit-node--top">
+              <span class="orbit-node__dot orbit-node__dot--cyan" aria-hidden="true"></span>
+              <span data-i18n="hero_node_web">Web Development</span>
+            </div>
+            <div class="orbit-node orbit-node--tr">
+              <span class="orbit-node__dot orbit-node__dot--blue" aria-hidden="true"></span>
+              <span data-i18n="hero_node_ai">Artificial Intelligence</span>
+            </div>
+            <div class="orbit-node orbit-node--br">
+              <span class="orbit-node__dot orbit-node__dot--green" aria-hidden="true"></span>
+              <span data-i18n="hero_node_cyber">Cybersecurity</span>
+            </div>
+            <div class="orbit-node orbit-node--bottom">
+              <span class="orbit-node__dot orbit-node__dot--cyan" aria-hidden="true"></span>
+              <span data-i18n="hero_node_mobile">Mobile Applications</span>
+            </div>
+            <div class="orbit-node orbit-node--bl">
+              <span class="orbit-node__dot orbit-node__dot--green" aria-hidden="true"></span>
+              <span data-i18n="hero_node_robotics">Robotics</span>
+            </div>
+            <div class="orbit-node orbit-node--tl">
+              <span class="orbit-node__dot orbit-node__dot--blue" aria-hidden="true"></span>
+              <span data-i18n="hero_node_business">Digital Business</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT US SECTION
+    ========================================================== -->
+    <section class="section section--alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="about_kicker">About Zeros Tech</span>
+          <h2 id="about-title" class="section-title" data-i18n="about_title">
+            Technology Is More Than Code. It's a Way to Create Impact.
+          </h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative card reveal">
+            <p class="about-narrative__lead" data-i18n="about_p1">
+              Zeros Tech is an Egyptian technology company focused on transforming ideas and real-world challenges into practical technological solutions.
+            </p>
+            <p class="about-narrative__text" data-i18n="about_p2">
+              We combine software development, artificial intelligence, cybersecurity, networking, robotics, and digital transformation to help businesses innovate, operate efficiently, and grow.
+            </p>
+            <p class="about-narrative__philosophy" data-i18n="about_p3">
+              Our philosophy is simple: understand the problem, design the right solution, build it with modern technology, protect it, and continuously improve it.
+            </p>
+          </div>
+
+          <div class="principles-grid">
+            <article class="principle-card card reveal reveal--delay-1">
+              <div class="principle-card__num" aria-hidden="true">01</div>
+              <div class="principle-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title" data-i18n="principle_1_title">Understand the Challenge.</h3>
+              <p class="principle-card__desc" data-i18n="principle_1_desc">
+                We analyze business operations, constraints, and objectives before writing a single line of code.
+              </p>
+            </article>
+
+            <article class="principle-card card reveal reveal--delay-2">
+              <div class="principle-card__num" aria-hidden="true">02</div>
+              <div class="principle-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"/>
+                  <path d="M9 9h6v6H9z"/>
+                  <path d="M9 3v6M15 3v6M9 15v6M15 15v6M3 9h6M3 15h6M15 9h6M15 15h6"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title" data-i18n="principle_2_title">Build the Right Solution.</h3>
+              <p class="principle-card__desc" data-i18n="principle_2_desc">
+                We engineer scalable, secure architectures using the right discipline or combination of technologies.
+              </p>
+            </article>
+
+            <article class="principle-card card reveal reveal--delay-3">
+              <div class="principle-card__num" aria-hidden="true">03</div>
+              <div class="principle-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 17l6-6 4 4 8-8"/>
+                  <path d="M17 7h4v4"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title" data-i18n="principle_3_title">Create Sustainable Value.</h3>
+              <p class="principle-card__desc" data-i18n="principle_3_desc">
+                Every system is built for reliability, measurable business impact, and continuous improvement.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. OUR SERVICES SECTION
+    ========================================================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-kicker" data-i18n="services_kicker">Our Capabilities</span>
+          <h2 id="services-title" class="section-title" data-i18n="services_title">
+            Integrated Technical Services Under One Roof
+          </h2>
+          <p class="section-subtitle" data-i18n="services_subtitle">
+            Twelve specialized disciplines engineered to work independently or unite into a single digital ecosystem.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01 -->
+          <article class="service-card card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <path d="M8 21h8M12 17v4M7 8l3 2.5L7 13M13 13h4"/>
+                </svg>
+              </div>
+              <span class="service-card__index">01</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_1_title">Web Development</h3>
+            <p class="service-card__desc" data-i18n="srv_1_desc">
+              We design and develop modern digital experiences focused on performance, usability, security, and scalability.
+            </p>
+            <ul class="capability-tags" aria-label="Web Development Capabilities">
+              <li data-i18n="srv_1_c1">Corporate Websites</li>
+              <li data-i18n="srv_1_c2">E-commerce Platforms</li>
+              <li data-i18n="srv_1_c3">Booking Systems</li>
+              <li data-i18n="srv_1_c4">Admin Dashboards</li>
+              <li data-i18n="srv_1_c5">Service Platforms</li>
+              <li data-i18n="srv_1_c6">Web Applications</li>
+            </ul>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card card reveal reveal--delay-1">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+                  <path d="M10 18h4M9 6h6"/>
+                </svg>
+              </div>
+              <span class="service-card__index">02</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_2_title">Mobile Application Development</h3>
+            <p class="service-card__desc" data-i18n="srv_2_desc">
+              We transform business ideas into mobile applications that connect businesses with their customers and simplify everyday operations.
+            </p>
+            <ul class="capability-tags" aria-label="Mobile Application Capabilities">
+              <li data-i18n="srv_2_c1">Customer Applications</li>
+              <li data-i18n="srv_2_c2">Admin Applications</li>
+              <li data-i18n="srv_2_c3">Dashboard Integration</li>
+              <li data-i18n="srv_2_c4">Push Notifications</li>
+              <li data-i18n="srv_2_c5">Electronic Payments</li>
+              <li data-i18n="srv_2_c6">Orders and Reservations</li>
+            </ul>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card card reveal reveal--delay-2">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/>
+                  <path d="M6 10v1a6 6 0 0 0 12 0v-1"/>
+                  <path d="M12 17v5M8 22h8"/>
+                  <circle cx="9.5" cy="6.5" r="0.5" fill="currentColor"/>
+                  <circle cx="14.5" cy="6.5" r="0.5" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="service-card__index">03</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_3_title">Artificial Intelligence</h3>
+            <p class="service-card__desc" data-i18n="srv_3_desc">
+              We turn traditional processes and business data into intelligent systems that improve efficiency and support better decision-making.
+            </p>
+            <ul class="capability-tags" aria-label="Artificial Intelligence Capabilities">
+              <li data-i18n="srv_3_c1">AI Assistants</li>
+              <li data-i18n="srv_3_c2">Data Analysis</li>
+              <li data-i18n="srv_3_c3">Business Automation</li>
+              <li data-i18n="srv_3_c4">Computer Vision</li>
+              <li data-i18n="srv_3_c5">Intelligent Recommendations</li>
+              <li data-i18n="srv_3_c6">Business Intelligence</li>
+            </ul>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card card reveal reveal--delay-3">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="service-card__index">04</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_4_title">Cybersecurity</h3>
+            <p class="service-card__desc" data-i18n="srv_4_desc">
+              We help protect digital environments by identifying security weaknesses and strengthening applications, networks, systems, and data.
+            </p>
+            <ul class="capability-tags" aria-label="Cybersecurity Capabilities">
+              <li data-i18n="srv_4_c1">Security Assessment</li>
+              <li data-i18n="srv_4_c2">Vulnerability Identification</li>
+              <li data-i18n="srv_4_c3">Application Security</li>
+              <li data-i18n="srv_4_c4">Network Security</li>
+              <li data-i18n="srv_4_c5">Data Protection</li>
+              <li data-i18n="srv_4_c6">Security Monitoring</li>
+            </ul>
+          </article>
+
+          <!-- Service 05 -->
+          <article class="service-card card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="5" r="2.5"/>
+                  <circle cx="5" cy="19" r="2.5"/>
+                  <circle cx="19" cy="19" r="2.5"/>
+                  <path d="M12 7.5v4.5M12 12l-5.5 4.8M12 12l5.5 4.8"/>
+                </svg>
+              </div>
+              <span class="service-card__index">05</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_5_title">Networking Solutions</h3>
+            <p class="service-card__desc" data-i18n="srv_5_desc">
+              We build reliable network infrastructures that connect devices, systems, and teams securely and efficiently.
+            </p>
+            <ul class="capability-tags" aria-label="Networking Solutions Capabilities">
+              <li data-i18n="srv_5_c1">Network Design</li>
+              <li data-i18n="srv_5_c2">IT Infrastructure</li>
+              <li data-i18n="srv_5_c3">Device Connectivity</li>
+              <li data-i18n="srv_5_c4">Network Protection</li>
+              <li data-i18n="srv_5_c5">Monitoring</li>
+              <li data-i18n="srv_5_c6">Connectivity Management</li>
+            </ul>
+          </article>
+
+          <!-- Service 06 -->
+          <article class="service-card card reveal reveal--delay-1">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="7" width="12" height="10" rx="2"/>
+                  <path d="M12 3v4M9 11h.01M15 11h.01M9 14h6M3 10v4M21 10v4M8 21l2-4M16 21l-2-4"/>
+                </svg>
+              </div>
+              <span class="service-card__index">06</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_6_title">Robotics &amp; Arduino</h3>
+            <p class="service-card__desc" data-i18n="srv_6_desc">
+              We develop intelligent robotic systems by combining programming, electronic components, sensors, motors, and automation.
+            </p>
+            <ul class="capability-tags" aria-label="Robotics and Arduino Capabilities">
+              <li data-i18n="srv_6_c1">Arduino</li>
+              <li data-i18n="srv_6_c2">Ultrasonic Sensors</li>
+              <li data-i18n="srv_6_c3">Motors</li>
+              <li data-i18n="srv_6_c4">Motor Drivers</li>
+              <li data-i18n="srv_6_c5">Electronic Sensors</li>
+              <li data-i18n="srv_6_c6">Microcontrollers</li>
+            </ul>
+          </article>
+
+          <!-- Service 07 -->
+          <article class="service-card card reveal reveal--delay-2">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                  <path d="M3 3v5h5"/>
+                  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+                  <path d="M16 16h5v5"/>
+                </svg>
+              </div>
+              <span class="service-card__index">07</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_7_title">Digital Transformation</h3>
+            <p class="service-card__desc" data-i18n="srv_7_desc">
+              We help traditional businesses become digital businesses through integrated technological solutions that improve operations and customer experiences.
+            </p>
+            <ul class="capability-tags" aria-label="Digital Transformation Capabilities">
+              <li data-i18n="srv_7_c1">Digital Business Systems</li>
+              <li data-i18n="srv_7_c2">Online Ordering</li>
+              <li data-i18n="srv_7_c3">Electronic Payments</li>
+              <li data-i18n="srv_7_c4">Customer Relationship Management</li>
+              <li data-i18n="srv_7_c5">Digital Analytics</li>
+              <li data-i18n="srv_7_c6">Business Process Automation</li>
+            </ul>
+          </article>
+
+          <!-- Service 08 -->
+          <article class="service-card card reveal reveal--delay-3">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+                  <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/>
+                </svg>
+              </div>
+              <span class="service-card__index">08</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_8_title">Social Media &amp; Business Development</h3>
+            <p class="service-card__desc" data-i18n="srv_8_desc">
+              We build strong digital identities and transform social media into a strategic channel for brand awareness, engagement, and business growth.
+            </p>
+            <ul class="capability-tags" aria-label="Social Media and Business Development Capabilities">
+              <li data-i18n="srv_8_c1">Social Media Management</li>
+              <li data-i18n="srv_8_c2">Visual Identity</li>
+              <li data-i18n="srv_8_c3">Content Creation</li>
+              <li data-i18n="srv_8_c4">Advertising Campaigns</li>
+              <li data-i18n="srv_8_c5">Audience Engagement</li>
+              <li data-i18n="srv_8_c6">Performance Analytics</li>
+            </ul>
+          </article>
+
+          <!-- Service 09 -->
+          <article class="service-card card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="M2 7l10 6 10-6"/>
+                  <path d="M12 16.5l-2.1-2a1.45 1.45 0 0 1 2.1-2 1.45 1.45 0 0 1 2.1 2L12 16.5z"/>
+                </svg>
+              </div>
+              <span class="service-card__index">09</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_9_title">Digital Wedding Invitations</h3>
+            <p class="service-card__desc" data-i18n="srv_9_desc">
+              We design and build interactive digital wedding invitations that combine refined aesthetics with seamless guest RSVP, event details, and smart sharing.
+            </p>
+            <ul class="capability-tags" aria-label="Digital Wedding Invitations Capabilities">
+              <li data-i18n="srv_9_c1">Interactive Invitation Pages</li>
+              <li data-i18n="srv_9_c2">RSVP Management</li>
+              <li data-i18n="srv_9_c3">Event Location Maps</li>
+              <li data-i18n="srv_9_c4">Countdown Timers</li>
+              <li data-i18n="srv_9_c5">QR Code Check-In</li>
+              <li data-i18n="srv_9_c6">Instant WhatsApp &amp; Social Sharing</li>
+            </ul>
+          </article>
+
+          <!-- Service 10 -->
+          <article class="service-card card reveal reveal--delay-1">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <circle cx="12" cy="12" r="5"/>
+                  <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                  <path d="M16.5 7.5L21 3M18 3h3v3"/>
+                </svg>
+              </div>
+              <span class="service-card__index">10</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_10_title">Media Buying</h3>
+            <p class="service-card__desc" data-i18n="srv_10_desc">
+              We plan, manage, and optimize paid advertising campaigns across digital platforms to maximize reach, lead quality, and measurable business growth.
+            </p>
+            <ul class="capability-tags" aria-label="Media Buying Capabilities">
+              <li data-i18n="srv_10_c1">Paid Social Campaigns</li>
+              <li data-i18n="srv_10_c2">Search &amp; Display Ads</li>
+              <li data-i18n="srv_10_c3">Audience Targeting</li>
+              <li data-i18n="srv_10_c4">Ad Budget Optimization</li>
+              <li data-i18n="srv_10_c5">Conversion Tracking</li>
+              <li data-i18n="srv_10_c6">Campaign Reporting</li>
+            </ul>
+          </article>
+
+          <!-- Service 11 -->
+          <article class="service-card card reveal reveal--delay-2">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M3 9h18"/>
+                  <rect x="6" y="12" width="5" height="5" rx="1"/>
+                  <path d="M14 13h4M14 16h3"/>
+                </svg>
+              </div>
+              <span class="service-card__index">11</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_11_title">Portfolios</h3>
+            <p class="service-card__desc" data-i18n="srv_11_desc">
+              We design and build custom portfolio websites that present personal brands, creative projects, and corporate capabilities with clarity and polish.
+            </p>
+            <ul class="capability-tags" aria-label="Portfolios Capabilities">
+              <li data-i18n="srv_11_c1">Personal Brand Websites</li>
+              <li data-i18n="srv_11_c2">Creative Showcases</li>
+              <li data-i18n="srv_11_c3">Case Study Layouts</li>
+              <li data-i18n="srv_11_c4">Responsive Galleries</li>
+              <li data-i18n="srv_11_c5">SEO Optimization</li>
+              <li data-i18n="srv_11_c6">Fast Custom Deployment</li>
+            </ul>
+          </article>
+
+          <!-- Service 12 -->
+          <article class="service-card card reveal reveal--delay-3">
+            <div class="service-card__top">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2.5"/>
+                  <polygon points="10 9 16 12 10 15 10 9"/>
+                  <path d="M6 4v16M18 4v16"/>
+                </svg>
+              </div>
+              <span class="service-card__index">12</span>
+            </div>
+            <h3 class="service-card__title" data-i18n="srv_12_title">Motion Graphics</h3>
+            <p class="service-card__desc" data-i18n="srv_12_desc">
+              We produce dynamic motion graphics and animated visual stories that simplify complex concepts, elevate brand identity, and engage audiences.
+            </p>
+            <ul class="capability-tags" aria-label="Motion Graphics Capabilities">
+              <li data-i18n="srv_12_c1">Explainer Videos</li>
+              <li data-i18n="srv_12_c2">2D Animation</li>
+              <li data-i18n="srv_12_c3">Logo Animation</li>
+              <li data-i18n="srv_12_c4">Social Media Reels</li>
+              <li data-i18n="srv_12_c5">Promotional Ads</li>
+              <li data-i18n="srv_12_c6">Visual Storytelling</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. OUR TECHNOLOGY ECOSYSTEM
+    ========================================================== -->
+    <section class="section section--alt" id="ecosystem" aria-labelledby="ecosystem-title">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-kicker" data-i18n="eco_kicker">Unified Architecture</span>
+          <h2 id="ecosystem-title" class="section-title" data-i18n="eco_title">
+            One Client. Multiple Solutions. One Connected Ecosystem.
+          </h2>
+          <p class="section-subtitle" data-i18n="eco_subtitle">
+            Instead of operating as isolated tools, every Zeros Tech discipline shares data, security, and business logic to form a cohesive technological experience.
+          </p>
+        </div>
+
+        <div class="ecosystem-board card reveal">
+          <div class="ecosystem-diagram" role="region" aria-label="Interactive Zeros Tech Ecosystem Diagram">
+            <svg class="ecosystem-diagram__svg" viewBox="0 0 800 440" fill="none" aria-hidden="true">
+              <!-- Outer structural frame rings -->
+              <ellipse cx="400" cy="220" rx="310" ry="168" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="5 6"/>
+              <ellipse cx="400" cy="220" rx="190" ry="110" stroke="currentColor" stroke-opacity="0.14"/>
+
+              <!-- Connection spokes from center (400,220) to 8 discipline nodes -->
+              <line class="eco-spoke" data-eco-line="web" x1="400" y1="220" x2="400" y2="48"/>
+              <line class="eco-spoke" data-eco-line="mobile" x1="400" y1="220" x2="625" y2="85"/>
+              <line class="eco-spoke" data-eco-line="ai" x1="400" y1="220" x2="705" y2="220"/>
+              <line class="eco-spoke" data-eco-line="cyber" x1="400" y1="220" x2="625" y2="355"/>
+              <line class="eco-spoke" data-eco-line="networks" x1="400" y1="220" x2="400" y2="392"/>
+              <line class="eco-spoke" data-eco-line="robotics" x1="400" y1="220" x2="175" y2="355"/>
+              <line class="eco-spoke" data-eco-line="business" x1="400" y1="220" x2="95" y2="220"/>
+              <line class="eco-spoke" data-eco-line="social" x1="400" y1="220" x2="175" y2="85"/>
+            </svg>
+
+            <!-- Central Brand Element -->
+            <div class="eco-hub">
+              <div class="eco-hub__ring" aria-hidden="true"></div>
+              <span class="eco-hub__title">Zeros Tech</span>
+              <span class="eco-hub__subtitle" data-i18n="eco_hub_sub">Core Ecosystem</span>
+            </div>
+
+            <!-- 8 Discipline Nodes -->
+            <button type="button" class="eco-node eco-node--n1 is-active" data-eco="web" aria-pressed="true">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_web">Web</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n2" data-eco="mobile" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_mobile">Mobile</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n3" data-eco="ai" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_ai">AI</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n4" data-eco="cyber" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_cyber">Cybersecurity</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n5" data-eco="networks" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_networks">Networks</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n6" data-eco="robotics" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_robotics">Robotics</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n7" data-eco="business" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_business">Business Solutions</span>
+            </button>
+            <button type="button" class="eco-node eco-node--n8" data-eco="social" aria-pressed="false">
+              <span class="eco-node__dot" aria-hidden="true"></span>
+              <span data-i18n="eco_node_social">Social Media</span>
+            </button>
+          </div>
+
+          <div class="ecosystem-detail" id="ecosystem-detail" aria-live="polite">
+            <div class="ecosystem-detail__badge" id="eco-detail-badge">Web</div>
+            <h3 class="ecosystem-detail__title" id="eco-detail-title">Web Platforms Connected to Operations</h3>
+            <p class="ecosystem-detail__desc" id="eco-detail-desc">
+              Your corporate website, e-commerce storefront, and admin dashboards synchronize directly with mobile apps, payment workflows, AI analytics, and hardened security layers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. DIGITAL BUSINESS TRANSFORMATION
+    ========================================================== -->
+    <section class="section" id="transformation" aria-labelledby="transformation-title">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-kicker" data-i18n="trans_kicker">Modernization Blueprint</span>
+          <h2 id="transformation-title" class="section-title" data-i18n="trans_title">
+            Transforming Traditional Businesses Into Digital Businesses.
+          </h2>
+          <p class="section-subtitle" data-i18n="trans_subtitle">
+            Zeros Tech bridges traditional daily operations and modern technology — from a simple business to a complete digital ecosystem.
+          </p>
+        </div>
+
+        <div class="transformation-grid">
+          <!-- Example 1: Restaurants & Cafes -->
+          <article class="transform-card card reveal">
+            <header class="transform-card__header">
+              <span class="transform-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                  <line x1="6" y1="1" x2="6" y2="4"/>
+                  <line x1="10" y1="1" x2="10" y2="4"/>
+                  <line x1="14" y1="1" x2="14" y2="4"/>
+                </svg>
+              </span>
+              <h3 class="transform-card__title" data-i18n="tr_1_title">Restaurants &amp; Cafés</h3>
+            </header>
+
+            <div class="transform-compare">
+              <div class="transform-pane transform-pane--before">
+                <span class="transform-pane__label" data-i18n="label_before">Before</span>
+                <p class="transform-pane__text" data-i18n="tr_1_before">
+                  Traditional ordering and manual customer management.
+                </p>
+              </div>
+              <div class="transform-pane transform-pane--after">
+                <span class="transform-pane__label" data-i18n="label_after">After</span>
+                <ul class="transform-list">
+                  <li data-i18n="tr_1_a1">Digital Menu</li>
+                  <li data-i18n="tr_1_a2">Online Ordering</li>
+                  <li data-i18n="tr_1_a3">Mobile Applications</li>
+                  <li data-i18n="tr_1_a4">Customer Database</li>
+                  <li data-i18n="tr_1_a5">Loyalty Programs</li>
+                  <li data-i18n="tr_1_a6">Business Analytics</li>
+                  <li data-i18n="tr_1_a7">Social Media Integration</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Example 2: Supermarkets -->
+          <article class="transform-card card reveal reveal--delay-1">
+            <header class="transform-card__header">
+              <span class="transform-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+              </span>
+              <h3 class="transform-card__title" data-i18n="tr_2_title">Supermarkets</h3>
+            </header>
+
+            <div class="transform-compare">
+              <div class="transform-pane transform-pane--before">
+                <span class="transform-pane__label" data-i18n="label_before">Before</span>
+                <p class="transform-pane__text" data-i18n="tr_2_before">
+                  Walk-in-only purchasing, manual product tracking, and disconnected promotions.
+                </p>
+              </div>
+              <div class="transform-pane transform-pane--after">
+                <span class="transform-pane__label" data-i18n="label_after">After</span>
+                <ul class="transform-list">
+                  <li data-i18n="tr_2_a1">Online Shopping</li>
+                  <li data-i18n="tr_2_a2">Product Management</li>
+                  <li data-i18n="tr_2_a3">Delivery Integration</li>
+                  <li data-i18n="tr_2_a4">Digital Promotions</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Example 3: Retail Stores -->
+          <article class="transform-card card reveal">
+            <header class="transform-card__header">
+              <span class="transform-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                  <line x1="3" y1="6" x2="21" y2="6"/>
+                  <path d="M16 10a4 4 0 0 1-8 0"/>
+                </svg>
+              </span>
+              <h3 class="transform-card__title" data-i18n="tr_3_title">Retail Stores</h3>
+            </header>
+
+            <div class="transform-compare">
+              <div class="transform-pane transform-pane--before">
+                <span class="transform-pane__label" data-i18n="label_before">Before</span>
+                <p class="transform-pane__text" data-i18n="tr_3_before">
+                  In-store-only sales, scattered customer records, and limited visibility into demand.
+                </p>
+              </div>
+              <div class="transform-pane transform-pane--after">
+                <span class="transform-pane__label" data-i18n="label_after">After</span>
+                <ul class="transform-list">
+                  <li data-i18n="tr_3_a1">E-commerce Platforms</li>
+                  <li data-i18n="tr_3_a2">Customer Databases</li>
+                  <li data-i18n="tr_3_a3">Digital Offers</li>
+                  <li data-i18n="tr_3_a4">Sales Analytics</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Example 4: Service Businesses & Barbershops -->
+          <article class="transform-card card reveal reveal--delay-1">
+            <header class="transform-card__header">
+              <span class="transform-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2"/>
+                  <line x1="16" y1="2" x2="16" y2="6"/>
+                  <line x1="8" y1="2" x2="8" y2="6"/>
+                  <line x1="3" y1="10" x2="21" y2="10"/>
+                  <path d="M9 16l2 2 4-4"/>
+                </svg>
+              </span>
+              <h3 class="transform-card__title" data-i18n="tr_4_title">Service Businesses &amp; Barbershops</h3>
+            </header>
+
+            <div class="transform-compare">
+              <div class="transform-pane transform-pane--before">
+                <span class="transform-pane__label" data-i18n="label_before">Before</span>
+                <p class="transform-pane__text" data-i18n="tr_4_before">
+                  Manual appointment books, phone-only scheduling, and uncoordinated client follow-ups.
+                </p>
+              </div>
+              <div class="transform-pane transform-pane--after">
+                <span class="transform-pane__label" data-i18n="label_after">After</span>
+                <ul class="transform-list">
+                  <li data-i18n="tr_4_a1">Online Booking</li>
+                  <li data-i18n="tr_4_a2">Appointment Management</li>
+                  <li data-i18n="tr_4_a3">Customer Applications</li>
+                  <li data-i18n="tr_4_a4">Automated Reminders</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="transformation-banner reveal">
+          <span class="transformation-banner__dot" aria-hidden="true"></span>
+          <p data-i18n="trans_emphasis">From a simple business to a complete digital ecosystem.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. OUR WORK PROCESS
+    ========================================================== -->
+    <section class="section section--alt" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-kicker" data-i18n="proc_kicker">Our Methodology</span>
+          <h2 id="process-title" class="section-title" data-i18n="proc_title">
+            From Problem to Solution.
+          </h2>
+          <p class="section-subtitle" data-i18n="proc_subtitle">
+            A structured six-stage engineering workflow built for clarity, security, and continuous evolution.
+          </p>
+        </div>
+
+        <ol class="process-timeline">
+          <li class="process-step card reveal">
+            <span class="process-step__num">01</span>
+            <h3 class="process-step__title" data-i18n="proc_1_title">UNDERSTAND</h3>
+            <p class="process-step__desc" data-i18n="proc_1_desc">
+              Understand the problem, requirements, and business needs.
+            </p>
+          </li>
+
+          <li class="process-step card reveal reveal--delay-1">
+            <span class="process-step__num">02</span>
+            <h3 class="process-step__title" data-i18n="proc_2_title">PLAN</h3>
+            <p class="process-step__desc" data-i18n="proc_2_desc">
+              Define the solution and select the appropriate technologies.
+            </p>
+          </li>
+
+          <li class="process-step card reveal reveal--delay-2">
+            <span class="process-step__num">03</span>
+            <h3 class="process-step__title" data-i18n="proc_3_title">DESIGN</h3>
+            <p class="process-step__desc" data-i18n="proc_3_desc">
+              Create the product experience and solution architecture.
+            </p>
+          </li>
+
+          <li class="process-step card reveal">
+            <span class="process-step__num">04</span>
+            <h3 class="process-step__title" data-i18n="proc_4_title">DEVELOP</h3>
+            <p class="process-step__desc" data-i18n="proc_4_desc">
+              Build the system and integrate its components.
+            </p>
+          </li>
+
+          <li class="process-step card reveal reveal--delay-1">
+            <span class="process-step__num">05</span>
+            <h3 class="process-step__title" data-i18n="proc_5_title">PROTECT</h3>
+            <p class="process-step__desc" data-i18n="proc_5_desc">
+              Evaluate security and test the solution.
+            </p>
+          </li>
+
+          <li class="process-step card reveal reveal--delay-2">
+            <span class="process-step__num">06</span>
+            <h3 class="process-step__title" data-i18n="proc_6_title">IMPROVE</h3>
+            <p class="process-step__desc" data-i18n="proc_6_desc">
+              Measure performance, analyze results, and continuously optimize.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. WHY CHOOSE ZEROS TECH?
+    ========================================================== -->
+    <section class="section" id="why-us" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="why_kicker">Competitive Advantages</span>
+          <h2 id="why-title" class="section-title" data-i18n="why_title">
+            Why Choose Zeros Tech?
+          </h2>
+          <p class="section-subtitle" data-i18n="why_subtitle">
+            We operate as an end-to-end technical partner focused on tangible business outcomes.
+          </p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="advantage-card card reveal">
+            <div class="advantage-card__header">
+              <span class="advantage-card__index">01</span>
+              <div class="advantage-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="advantage-card__title" data-i18n="why_1_title">Integrated Solutions</h3>
+            <p class="advantage-card__desc" data-i18n="why_1_desc">
+              Multiple technology services under one roof.
+            </p>
+          </article>
+
+          <article class="advantage-card card reveal reveal--delay-1">
+            <div class="advantage-card__header">
+              <span class="advantage-card__index">02</span>
+              <div class="advantage-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="advantage-card__title" data-i18n="why_2_title">Technology First</h3>
+            <p class="advantage-card__desc" data-i18n="why_2_desc">
+              Using modern technologies to create practical solutions.
+            </p>
+          </article>
+
+          <article class="advantage-card card reveal reveal--delay-2">
+            <div class="advantage-card__header">
+              <span class="advantage-card__index">03</span>
+              <div class="advantage-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="advantage-card__title" data-i18n="why_3_title">Security by Design</h3>
+            <p class="advantage-card__desc" data-i18n="why_3_desc">
+              Cybersecurity is an essential part of the solution.
+            </p>
+          </article>
+
+          <article class="advantage-card card reveal">
+            <div class="advantage-card__header">
+              <span class="advantage-card__index">04</span>
+              <div class="advantage-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="advantage-card__title" data-i18n="why_4_title">Innovation</h3>
+            <p class="advantage-card__desc" data-i18n="why_4_desc">
+              Combining AI, robotics, and automation to solve real challenges.
+            </p>
+          </article>
+
+          <article class="advantage-card advantage-card--wide card reveal reveal--delay-1">
+            <div class="advantage-card__header">
+              <span class="advantage-card__index">05</span>
+              <div class="advantage-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="advantage-card__title" data-i18n="why_5_title">Business-Oriented Thinking</h3>
+            <p class="advantage-card__desc" data-i18n="why_5_desc">
+              We focus on real business value, not just building software.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. OUR VISION & FUTURE
+    ========================================================== -->
+    <section class="section section--alt vision-section" id="vision" aria-labelledby="vision-title">
+      <div class="container">
+        <div class="vision-panel card reveal">
+          <div class="vision-panel__content">
+            <span class="section-kicker" data-i18n="vis_kicker">Long-Term Direction</span>
+            <h2 id="vision-title" class="section-title" data-i18n="vis_title">
+              Where Are We Going?
+            </h2>
+            <p class="vision-panel__lead" data-i18n="vis_p1">
+              Our vision is to build an Egyptian technology company capable of developing innovative solutions that reach global markets.
+            </p>
+            <p class="vision-panel__text" data-i18n="vis_p2">
+              We aim to contribute to the future of technology through artificial intelligence, cybersecurity, smart factories, robotics, automation, digital businesses, and smart cities.
+            </p>
+          </div>
+
+          <div class="vision-panel__pillars">
+            <h3 class="vision-pillars__heading" data-i18n="vis_directions_label">Future Focus Domains</h3>
+            <ul class="vision-pillars__list">
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d1">Artificial Intelligence</span></li>
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d2">Cybersecurity</span></li>
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d3">Smart Factories</span></li>
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d4">Robotics</span></li>
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d5">Digital Businesses</span></li>
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d6">Automation</span></li>
+              <li class="vision-pill"><span class="vision-pill__dot" aria-hidden="true"></span><span data-i18n="vis_d7">Smart Cities</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. CONTACT SECTION
+    ========================================================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-kicker" data-i18n="con_kicker">Start a Conversation</span>
+            <h2 id="contact-title" class="section-title" data-i18n="con_title">
+              Have an Idea? Let's Build It Together.
+            </h2>
+            <p class="contact-info__text" data-i18n="con_subtitle">
+              Whether you are starting a new business, transforming an existing operation, or looking for an innovative technological solution, we are ready to understand your needs and explore the possibilities.
+            </p>
+
+            <!-- Editable placeholder company contact channels -->
+            <div class="contact-channels">
+              <div class="contact-channel">
+                <span class="contact-channel__label" data-i18n="con_email_label">Email (Placeholder)</span>
+                <a href="mailto:zerostech9999@gmail.com" class="contact-channel__value">
+                  contact@zerostech9999@gmail.com
+                </a>
+              </div>
+              <div class="contact-channel">
+                <span class="contact-channel__label" data-i18n="con_phone_label">Phone (Placeholder)</span>
+                <span class="contact-channel__value">+20 1033564682</span>
+              </div>
+              <div class="contact-channel">
+                <span class="contact-channel__label" data-i18n="con_loc_label">Headquarters</span>
+                <span class="contact-channel__value" data-i18n="con_loc_val">Egypt</span>
+              </div>
+            </div>
+
+            <div class="social-block">
+              <span class="social-block__label" data-i18n="con_social_label">Connect With Us</span>
+              <ul class="social-links">
+                <li>
+                  <a href="https://www.tiktok.com/@zeros.tech4?_r=1&amp;_t=ZS-9C8jSCykKIC" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Zeros Tech on TikTok" title="TikTok">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                    </svg>
+                    <span>TikTok</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com/zeros_tech?utm_source=qr&amp;hvrq=MXZ3ZDJlc3lpcDQ0bQ==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Zeros Tech on Instagram" title="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                    <span>Instagram</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com/share/1CZjtzJh2D/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Zeros Tech on Facebook" title="Facebook">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                    <span>Facebook</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Form prepared for future backend integration (set data-endpoint to your API URL when deploying) -->
+          <form
+            class="contact-form card reveal reveal--delay-1"
+            id="contact-form"
+            action="#"
+            method="POST"
+            data-endpoint=""
+            novalidate
+          >
+            <div class="form-group">
+              <label for="full-name" class="form-label" data-i18n="form_name_label">Full Name</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                class="form-control"
+                autocomplete="name"
+                required
+                minlength="2"
+                placeholder="Enter your full name"
+                data-i18n-placeholder="form_name_ph"
+                aria-describedby="full-name-error"
+              >
+              <span class="form-error" id="full-name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label" data-i18n="form_email_label">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                autocomplete="email"
+                required
+                placeholder="you@company.com"
+                data-i18n-placeholder="form_email_ph"
+                aria-describedby="email-error"
+              >
+              <span class="form-error" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="service-required" class="form-label" data-i18n="form_service_label">Service Required</label>
+              <select
+                id="service-required"
+                name="serviceRequired"
+                class="form-control form-select"
+                required
+                aria-describedby="service-error"
+              >
+                <option value="" data-i18n="form_service_opt_default">Select a service or integrated solution</option>
+                <option value="web-development" data-i18n="srv_1_title">Web Development</option>
+                <option value="mobile-applications" data-i18n="srv_2_title">Mobile Application Development</option>
+                <option value="artificial-intelligence" data-i18n="srv_3_title">Artificial Intelligence</option>
+                <option value="cybersecurity" data-i18n="srv_4_title">Cybersecurity</option>
+                <option value="networking-solutions" data-i18n="srv_5_title">Networking Solutions</option>
+                <option value="robotics-arduino" data-i18n="srv_6_title">Robotics &amp; Arduino</option>
+                <option value="digital-transformation" data-i18n="srv_7_title">Digital Transformation</option>
+                <option value="social-business-dev" data-i18n="srv_8_title">Social Media &amp; Business Development</option>
+                <option value="digital-wedding-invitations" data-i18n="srv_9_title">Digital Wedding Invitations</option>
+                <option value="media-buying" data-i18n="srv_10_title">Media Buying</option>
+                <option value="portfolios" data-i18n="srv_11_title">Portfolios</option>
+                <option value="motion-graphics" data-i18n="srv_12_title">Motion Graphics</option>
+                <option value="integrated-ecosystem" data-i18n="form_service_opt_eco">Integrated Multi-Service Ecosystem</option>
+              </select>
+              <span class="form-error" id="service-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="project-details" class="form-label" data-i18n="form_details_label">Project Details</label>
+              <textarea
+                id="project-details"
+                name="projectDetails"
+                class="form-control form-textarea"
+                rows="4"
+                required
+                minlength="10"
+                placeholder="Briefly describe your challenge, goals, or desired digital solution..."
+                data-i18n-placeholder="form_details_ph"
+                aria-describedby="details-error"
+              ></textarea>
+              <span class="form-error" id="details-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="contact-submit">
+              <span data-i18n="form_submit">Send Inquiry</span>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       10. FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo brand-logo--full" dir="ltr" aria-label="Zeros Tech Back to Top">
+          <span class="brand-logo__main">
+            <svg class="brand-logo__mark" width="52" height="52" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ztOrbitFooter" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" style="stop-color: var(--text-primary)"/>
+                  <stop offset="42%" style="stop-color: var(--accent-cyan)"/>
+                  <stop offset="100%" style="stop-color: var(--accent-blue)"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(50,50)">
+                <circle cx="0" cy="0" r="6.5" fill="currentColor"/>
+                <g transform="rotate(-12)">
+                  <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitFooter)" stroke-width="4.2" stroke-linecap="round"/>
+                  <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+                </g>
+                <g transform="rotate(-128)">
+                  <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitFooter)" stroke-width="4.2" stroke-linecap="round"/>
+                  <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+                </g>
+                <g transform="rotate(118)">
+                  <path d="M 5.1,-38.5 A 19,40 0 1,1 -5.1,-38.5" stroke="url(#ztOrbitFooter)" stroke-width="4.2" stroke-linecap="round"/>
+                  <circle cx="0" cy="-40" r="5.2" stroke="currentColor" stroke-width="3.6"/>
+                </g>
+              </g>
+            </svg>
+            <span class="brand-logo__divider" aria-hidden="true"></span>
+            <span class="brand-logo__wordstack">
+              <span class="brand-logo__wordmark">ZER<span class="brand-logo__o">O</span>S</span>
+              <span class="brand-logo__subrow">
+                <span class="brand-logo__subline" aria-hidden="true"></span>
+                <span class="brand-logo__tech">TECH</span>
+              </span>
+            </span>
+          </span>
+          <span class="brand-logo__estd">
+            <span class="brand-logo__estd-line" aria-hidden="true"></span>
+            <span>ESTD 2026</span>
+            <span class="brand-logo__estd-line" aria-hidden="true"></span>
+          </span>
+        </a>
+        <p class="footer-brand__desc" data-i18n="footer_desc">
+          Technology that transforms ideas into opportunities.
+        </p>
+        <p class="footer-brand__slogan">
+          <span data-i18n="brand_slogan">Build • Protect • Innovate</span>
+          <span aria-hidden="true"> — </span>
+          <span lang="ar" dir="rtl">بناء • حماية • تطوير</span>
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <ul class="social-links social-links--compact" aria-label="Footer Social Media Links">
+          <li>
+            <a href="https://www.tiktok.com/@zeros.tech4?_r=1&amp;_t=ZS-9C8jSCykKIC" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Zeros Tech on TikTok" title="TikTok">
+              <span>TikTok</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/zeros_tech?utm_source=qr&amp;hvrq=MXZ3ZDJlc3lpcDQ0bQ==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Zeros Tech on Instagram" title="Instagram">
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/share/1CZjtzJh2D/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Zeros Tech on Facebook" title="Facebook">
+              <span>Facebook</span>
+            </a>
+          </li>
+        </ul>
+
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+          <span data-i18n="back_to_top">Back to Top</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> <span data-i18n="footer_rights">Zeros Tech. All Rights Reserved.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
